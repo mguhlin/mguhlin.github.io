@@ -66,6 +66,23 @@
     "featured": true
   },
   {
+    "id": "vibe-coding-classroom",
+    "repo": "mguhlin.github.io",
+    "name": "Vibe-Coding Classroom",
+    "category": "Learning",
+    "eyebrow": "Seven standalone classroom examples",
+    "description": "Try seven visual classroom activities, download each as an offline HTML file, and copy prompts to adapt them with AI. Explore exit tickets, sorting, checklists, and a schoolyard habitat simulation.",
+    "url": "https://mguhlin.github.io/learning/vibe-coding/",
+    "source_url": "https://github.com/mguhlin/mguhlin.github.io/tree/main/learning/vibe-coding",
+    "image": "vibe-coding-classroom.webp",
+    "tags": [
+      "Vibe coding",
+      "Standalone HTML",
+      "Classroom",
+      "Prompts"
+    ]
+  },
+  {
     "repo": "nspa",
     "name": "AI & Scholarship Resources",
     "category": "Learning",
