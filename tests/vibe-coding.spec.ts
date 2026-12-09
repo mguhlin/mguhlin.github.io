@@ -9,6 +9,11 @@ const ids = ['shadow-detective','fraction-garden','matter-sort','source-sense','
 test('toolkit has seven examples, usable filters, prompts, and downloads', async ({ page }) => {
   await page.goto(root);
   await expect(page.locator('.example')).toHaveCount(7);
+  const photos=page.locator('.example-art img');
+  await expect(photos).toHaveCount(7);
+  expect(new Set(await photos.evaluateAll(images=>images.map(image=>image.getAttribute('src')))).size).toBe(7);
+  await photos.evaluateAll(images=>images.forEach(image=>(image as HTMLImageElement).loading='eager'));
+  await expect.poll(()=>photos.evaluateAll(images=>images.every(image=>(image as HTMLImageElement).complete&&(image as HTMLImageElement).naturalWidth>0))).toBe(true);
   for (const [name,count] of [['Exit tickets',2],['Sorting',2],['Checklists',2],['Simulation',1]] as const) {
     await page.getByRole('button',{name,exact:true}).click();
     await expect(page.locator('.example:visible')).toHaveCount(count);
@@ -118,6 +123,9 @@ test('every downloaded HTML runs from disk, makes no network requests, and fits 
     await page.goto(pathToFileURL(resolve(`learning/vibe-coding/examples/${id}.html`)).href);
     await expect(page.getByRole('heading',{level:1})).toBeVisible();
     await expect(page.locator('#activity')).not.toBeEmpty();
+    const photo=page.locator('.activity-photo img');
+    await expect(photo).toHaveAttribute('src',/^data:image\/webp;base64,/);
+    await expect.poll(()=>photo.evaluate(image=>(image as HTMLImageElement).complete&&(image as HTMLImageElement).naturalWidth>0)).toBe(true);
     expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
     const text=readFileSync(resolve(`learning/vibe-coding/examples/${id}.html`),'utf8');
     expect(text).not.toMatch(/last (updated|modified|reviewed|checked)|generated on/i);

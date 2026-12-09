@@ -14,10 +14,18 @@ the main project directory.
 - Revision Studio: writing revision checklist
 - Schoolyard Habitat Planner: resource-budget simulation
 
-Each activity embeds its styles, scripts, data, and SVG illustrations. It runs
+The toolkit uses the [Nepantla Innovation website colors and type](https://nepantlainnovation.com/branding/): navy and ocean blue, silver, white, Georgia headings, and Aptos/Segoe UI body text.
+
+Each activity embeds its styles, scripts, data, SVG models, and its own photorealistic cover image. It runs
 offline without accounts, external dependencies, or persistent response storage.
-The toolkit page uses Google Fonts, with local fallback fonts. The ZIP contains
-the toolkit index and all seven activity files; activity links work after extraction.
+No remote fonts are loaded. The ZIP contains the toolkit index, all seven activity
+files, and the seven optimized WebP photographs used by the index; links and
+images work after extraction. The activities need no companion image files.
+
+The seven photographs were made with the built-in image-generation tool and
+depict fictional classroom settings. [Exact generation prompts](src/image-prompts.json)
+and final images in [images/](images/) are retained with the source. Mathematical
+and scientific models remain precise SVGs for the questions.
 
 Edit the activity content and SVG helpers in `scripts/build-vibe-coding.py`, and
 the shared sources in `learning/vibe-coding/src/`. Run:
