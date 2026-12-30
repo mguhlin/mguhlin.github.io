@@ -1,0 +1,18 @@
+Call number shelving
+
+I’m a school librarian. Help aides practice putting books in shelf order.
+
+Use these materials or invent safe examples. A mixed set of invented author labels and decimal call numbers.
+
+Let a player arrange a row of spines and check the order. Offer buttons as an alternative to dragging. Give me one offline HTML file with all styles and scripts included. Use navy, silver, and blue with legible type. Include visible keyboard focus and a phone layout. Use fictional data only. Do not add accounts, analytics, or network requests.
+
+Include a short test plan. Try 599.2 next to 599.12 and check the alphabetic tie-breaker. Tell me which checks still need a person.
+
+CRAFT
+Clarify • Help aides practice putting books in shelf order.
+Resource • A mixed set of invented author labels and decimal call numbers.
+Assemble • Let a player arrange a row of spines and check the order. Offer buttons as an alternative to dragging.
+Fortify • Try 599.2 next to 599.12 and check the alphabetic tie-breaker.
+Transfer • Ask an aide to explain the hardest pair and add it to the next round.
+
+https://mguhlin.github.io/craft/tools/call-number-shelving-game/

@@ -1,0 +1,18 @@
+Boolean search trainer
+
+I’m a school librarian. Help researchers see how search operators affect results.
+
+Use these materials or invent safe examples. A small invented article catalog, tags, and three queries.
+
+Support AND, OR, NOT, quotes, and parentheses. Show matching article titles and offer a reset. Give me one offline HTML file with all styles and scripts included. Use navy, silver, and blue with legible type. Include visible keyboard focus and a phone layout. Use fictional data only. Do not add accounts, analytics, or network requests.
+
+Include a short test plan. Predict the matching items before running a query. Test an unmatched quote. Tell me which checks still need a person.
+
+CRAFT
+Clarify • Help researchers see how search operators affect results.
+Resource • A small invented article catalog, tags, and three queries.
+Assemble • Support AND, OR, NOT, quotes, and parentheses. Show matching article titles and offer a reset.
+Fortify • Predict the matching items before running a query. Test an unmatched quote.
+Transfer • Have a partner improve one search and explain the difference.
+
+https://mguhlin.github.io/craft/tools/boolean-search-trainer/

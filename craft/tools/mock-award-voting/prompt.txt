@@ -1,0 +1,18 @@
+Mock book award
+
+I’m a school librarian. Help a reading group discuss its choices.
+
+Use these materials or invent safe examples. Fictional finalists and sample votes.
+
+Let a reader pick one finalist and display totals only after a vote. Include a way to reset sample results. Give me one offline HTML file with all styles and scripts included. Use navy, silver, and blue with legible type. Include visible keyboard focus and a phone layout. Use fictional data only. Do not add accounts, analytics, or network requests.
+
+Include a short test plan. Check ties and repeated votes. Label the results as a demonstration. Tell me which checks still need a person.
+
+CRAFT
+Clarify • Help a reading group discuss its choices.
+Resource • Fictional finalists and sample votes.
+Assemble • Let a reader pick one finalist and display totals only after a vote. Include a way to reset sample results.
+Fortify • Check ties and repeated votes. Label the results as a demonstration.
+Transfer • Invite another group to try it before planning a real ballot.
+
+https://mguhlin.github.io/craft/tools/mock-award-voting/

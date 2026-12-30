@@ -1,0 +1,18 @@
+Event countdown
+
+I’m a school librarian. Help visitors see how soon an event starts.
+
+Use these materials or invent safe examples. A fictional event, time zone, date, and room.
+
+Show a countdown and switch to an event message at the start. Include a plain date and time. Give me one offline HTML file with all styles and scripts included. Use navy, silver, and blue with legible type. Include visible keyboard focus and a phone layout. Use fictional data only. Do not add accounts, analytics, or network requests.
+
+Include a short test plan. Try past and future times. Check the display from across the room. Tell me which checks still need a person.
+
+CRAFT
+Clarify • Help visitors see how soon an event starts.
+Resource • A fictional event, time zone, date, and room.
+Assemble • Show a countdown and switch to an event message at the start. Include a plain date and time.
+Fortify • Try past and future times. Check the display from across the room.
+Transfer • Have the host check the room and replace the notice after the event.
+
+https://mguhlin.github.io/craft/tools/event-countdown-banner/

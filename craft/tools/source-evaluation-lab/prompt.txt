@@ -1,0 +1,18 @@
+Source evaluation lab
+
+I’m a school librarian. Help researchers explain why a source fits their question.
+
+Use these materials or invent safe examples. Two fictional source descriptions with contrasting dates, evidence, and authors.
+
+Guide readers through currency, relevance, authority, accuracy, and purpose. Ask for a reasoned judgment. Give me one offline HTML file with all styles and scripts included. Use navy, silver, and blue with legible type. Include visible keyboard focus and a phone layout. Use fictional data only. Do not add accounts, analytics, or network requests.
+
+Include a short test plan. Check that an old but relevant source can still be accepted with evidence. Tell me which checks still need a person.
+
+CRAFT
+Clarify • Help researchers explain why a source fits their question.
+Resource • Two fictional source descriptions with contrasting dates, evidence, and authors.
+Assemble • Guide readers through currency, relevance, authority, accuracy, and purpose. Ask for a reasoned judgment.
+Fortify • Check that an old but relevant source can still be accepted with evidence.
+Transfer • Discuss two different judgments and revise the weakest question.
+
+https://mguhlin.github.io/craft/tools/source-evaluation-lab/

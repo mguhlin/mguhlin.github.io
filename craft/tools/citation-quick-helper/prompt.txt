@@ -1,0 +1,18 @@
+Citation helper
+
+I’m a school librarian. Help writers find missing citation details.
+
+Use these materials or invent safe examples. A fictional book and an article, each with a sample citation.
+
+Collect source details and show an editable MLA or APA draft. Flag missing facts without inventing them. Give me one offline HTML file with all styles and scripts included. Use navy, silver, and blue with legible type. Include visible keyboard focus and a phone layout. Use fictional data only. Do not add accounts, analytics, or network requests.
+
+Include a short test plan. Compare punctuation and order with a current style guide. Try a missing date. Tell me which checks still need a person.
+
+CRAFT
+Clarify • Help writers find missing citation details.
+Resource • A fictional book and an article, each with a sample citation.
+Assemble • Collect source details and show an editable MLA or APA draft. Flag missing facts without inventing them.
+Fortify • Compare punctuation and order with a current style guide. Try a missing date.
+Transfer • Ask a teacher to check a draft before readers use it.
+
+https://mguhlin.github.io/craft/tools/citation-quick-helper/

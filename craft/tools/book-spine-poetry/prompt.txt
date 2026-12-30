@@ -1,0 +1,18 @@
+Book Spine Poetry Maker
+
+I’m a school librarian. Help fifth graders hear how line order changes a poem.
+
+Use these materials or invent safe examples. Three invented titles, a sample poem, and a keyboard-only test.
+
+Build a book spine poetry maker. Use “The Library Sleeps,” “A Page Turns,” and “The Dragons Wake.” Let readers add titles, move lines up or down, reset the poem, and download a PNG. Give me one offline HTML file with all styles and scripts included. Use navy, silver, and blue with legible type. Include visible keyboard focus and a phone layout. Use fictional data only. Do not add accounts, analytics, or network requests.
+
+Include a short test plan. Use only the keyboard. Check the saved image, reset the poem, and confirm nothing leaves the device. Tell me which checks still need a person.
+
+CRAFT
+Clarify • Help fifth graders hear how line order changes a poem.
+Resource • Three invented titles, a sample poem, and a keyboard-only test.
+Assemble • Build a book spine poetry maker. Use “The Library Sleeps,” “A Page Turns,” and “The Dragons Wake.” Let readers add titles, move lines up or down, reset the poem, and download a PNG.
+Fortify • Use only the keyboard. Check the saved image, reset the poem, and confirm nothing leaves the device.
+Transfer • Ask a colleague to change the ending and report one confusing control. Revise and retest.
+
+https://mguhlin.github.io/craft/tools/book-spine-poetry/

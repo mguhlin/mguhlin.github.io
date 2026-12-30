@@ -1,0 +1,18 @@
+Dewey explorer
+
+I’m a school librarian. Help readers locate a nonfiction topic.
+
+Use these materials or invent safe examples. Ten main Dewey classes and familiar example subjects.
+
+Make a wheel with a keyboard-friendly list. Show a sample subject and shelf note for each selection. Give me one offline HTML file with all styles and scripts included. Use navy, silver, and blue with legible type. Include visible keyboard focus and a phone layout. Use fictional data only. Do not add accounts, analytics, or network requests.
+
+Include a short test plan. Check call numbers against the local catalog. Try searching a synonym. Tell me which checks still need a person.
+
+CRAFT
+Clarify • Help readers locate a nonfiction topic.
+Resource • Ten main Dewey classes and familiar example subjects.
+Assemble • Make a wheel with a keyboard-friendly list. Show a sample subject and shelf note for each selection.
+Fortify • Check call numbers against the local catalog. Try searching a synonym.
+Transfer • Ask a library aide to try the directions and correct one shelf note.
+
+https://mguhlin.github.io/craft/tools/dewey-explorer-wheel/

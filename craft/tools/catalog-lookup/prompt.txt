@@ -1,0 +1,18 @@
+Catalog lookup
+
+I’m a school librarian. Help a reader locate an item by title or author.
+
+Use these materials or invent safe examples. Fictional titles, authors, call numbers, and availability values.
+
+Build a searchable mock catalog using sample rows and an empty-result message. Keep it disconnected from live records. Give me one offline HTML file with all styles and scripts included. Use navy, silver, and blue with legible type. Include visible keyboard focus and a phone layout. Use fictional data only. Do not add accounts, analytics, or network requests.
+
+Include a short test plan. Try punctuation, mixed case, and a missing title. Label simulated availability. Tell me which checks still need a person.
+
+CRAFT
+Clarify • Help a reader locate an item by title or author.
+Resource • Fictional titles, authors, call numbers, and availability values.
+Assemble • Build a searchable mock catalog using sample rows and an empty-result message. Keep it disconnected from live records.
+Fortify • Try punctuation, mixed case, and a missing title. Label simulated availability.
+Transfer • Have a catalog specialist check the labels before discussing an integration.
+
+https://mguhlin.github.io/craft/tools/catalog-lookup/

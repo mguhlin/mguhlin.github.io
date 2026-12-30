@@ -1,0 +1,18 @@
+Reading challenge tracker
+
+I’m a school librarian. Help a reader see progress toward a reading goal.
+
+Use these materials or invent safe examples. A sample goal, invented titles, and three milestone messages.
+
+Let a reader choose a goal, log or remove a book, and export or restore a practice list. Give me one offline HTML file with all styles and scripts included. Use navy, silver, and blue with legible type. Include visible keyboard focus and a phone layout. Use fictional data only. Do not add accounts, analytics, or network requests.
+
+Include a short test plan. Test a duplicate, a blank title, and a restored file. Clear shared devices. Tell me which checks still need a person.
+
+CRAFT
+Clarify • Help a reader see progress toward a reading goal.
+Resource • A sample goal, invented titles, and three milestone messages.
+Assemble • Let a reader choose a goal, log or remove a book, and export or restore a practice list.
+Fortify • Test a duplicate, a blank title, and a restored file. Clear shared devices.
+Transfer • Pilot with made-up titles, then decide if saving a history is appropriate.
+
+https://mguhlin.github.io/craft/tools/reading-challenge-tracker/

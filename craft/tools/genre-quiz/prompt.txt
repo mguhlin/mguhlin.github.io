@@ -1,0 +1,18 @@
+Find your next read
+
+I’m a school librarian. Help a reader pick a genre to explore.
+
+Use these materials or invent safe examples. Five interest questions and sample titles from six genres.
+
+Ask one question at a time, suggest a genre with three books, and offer a fresh start. Give me one offline HTML file with all styles and scripts included. Use navy, silver, and blue with legible type. Include visible keyboard focus and a phone layout. Use fictional data only. Do not add accounts, analytics, or network requests.
+
+Include a short test plan. Test all six results and verify titles against your shelves. Tell me which checks still need a person.
+
+CRAFT
+Clarify • Help a reader pick a genre to explore.
+Resource • Five interest questions and sample titles from six genres.
+Assemble • Ask one question at a time, suggest a genre with three books, and offer a fresh start.
+Fortify • Test all six results and verify titles against your shelves.
+Transfer • Try it at a book tasting and ask which recommendation surprised someone.
+
+https://mguhlin.github.io/craft/tools/genre-quiz/

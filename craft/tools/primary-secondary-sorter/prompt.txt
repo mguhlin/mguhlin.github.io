@@ -1,0 +1,18 @@
+Primary or secondary source?
+
+I’m a school librarian. Help students classify a source in context.
+
+Use these materials or invent safe examples. A research question, a diary entry, a photo, and a textbook excerpt.
+
+Let readers sort items, then reveal a short explanation tied to the question. Give me one offline HTML file with all styles and scripts included. Use navy, silver, and blue with legible type. Include visible keyboard focus and a phone layout. Use fictional data only. Do not add accounts, analytics, or network requests.
+
+Include a short test plan. Change the question and discuss when a source changes roles. Tell me which checks still need a person.
+
+CRAFT
+Clarify • Help students classify a source in context.
+Resource • A research question, a diary entry, a photo, and a textbook excerpt.
+Assemble • Let readers sort items, then reveal a short explanation tied to the question.
+Fortify • Change the question and discuss when a source changes roles.
+Transfer • Have a teacher contribute an ambiguous case for discussion.
+
+https://mguhlin.github.io/craft/tools/primary-secondary-sorter/

@@ -1,0 +1,18 @@
+Makerspace sign-up
+
+I’m a school librarian. Help staff plan fair access to a shared space.
+
+Use these materials or invent safe examples. Fictional stations, time slots, and sample aliases.
+
+Simulate booking one slot at a time. Show availability and let a user cancel a test booking. Give me one offline HTML file with all styles and scripts included. Use navy, silver, and blue with legible type. Include visible keyboard focus and a phone layout. Use fictional data only. Do not add accounts, analytics, or network requests.
+
+Include a short test plan. Check a duplicate request. A single-device prototype cannot prevent conflicts across devices. Tell me which checks still need a person.
+
+CRAFT
+Clarify • Help staff plan fair access to a shared space.
+Resource • Fictional stations, time slots, and sample aliases.
+Assemble • Simulate booking one slot at a time. Show availability and let a user cancel a test booking.
+Fortify • Check a duplicate request. A single-device prototype cannot prevent conflicts across devices.
+Transfer • Review access and conflict handling with staff before any live scheduling.
+
+https://mguhlin.github.io/craft/tools/signup-board/

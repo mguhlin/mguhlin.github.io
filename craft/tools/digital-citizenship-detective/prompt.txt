@@ -1,0 +1,18 @@
+Post or pass?
+
+I’m a school librarian. Help students think before sharing something online.
+
+Use these materials or invent safe examples. Fictional posts about a photo, a location, and a rumor.
+
+Let readers decide whether to post or pause. Give a reason and a safer option after each choice. Give me one offline HTML file with all styles and scripts included. Use navy, silver, and blue with legible type. Include visible keyboard focus and a phone layout. Use fictional data only. Do not add accounts, analytics, or network requests.
+
+Include a short test plan. Check advice against school guidance and remove identifying details. Tell me which checks still need a person.
+
+CRAFT
+Clarify • Help students think before sharing something online.
+Resource • Fictional posts about a photo, a location, and a rumor.
+Assemble • Let readers decide whether to post or pause. Give a reason and a safer option after each choice.
+Fortify • Check advice against school guidance and remove identifying details.
+Transfer • Ask a colleague to suggest a situation that needs more discussion.
+
+https://mguhlin.github.io/craft/tools/digital-citizenship-detective/

@@ -66,6 +66,22 @@
     "featured": true
   },
   {
+    "id": "craft",
+    "repo": "mguhlin.github.io",
+    "name": "Vibe Your Way to Free",
+    "category": "Learning",
+    "eyebrow": "Nepantla Innovation",
+    "description": "Use CRAFT to build library tools with AI. Try book spine poetry, browse 19 working examples, or take the school librarian workshop offline.",
+    "url": "https://mguhlin.github.io/craft/",
+    "source_url": "https://github.com/mguhlin/mguhlin.github.io/tree/main/craft",
+    "image": "craft-library.webp",
+    "tags": [
+      "CRAFT",
+      "Librarians",
+      "Vibe coding"
+    ]
+  },
+  {
     "id": "vibe-coding-classroom",
     "repo": "mguhlin.github.io",
     "name": "Vibe-Coding Classroom",

@@ -1,0 +1,18 @@
+Interactive library map
+
+I’m a school librarian. Help new visitors find a library space.
+
+Use these materials or invent safe examples. A fictional floor plan, zone labels, and plain-language directions.
+
+Make a selectable floor map and text list. Selecting a zone reveals a short route. Give me one offline HTML file with all styles and scripts included. Use navy, silver, and blue with legible type. Include visible keyboard focus and a phone layout. Use fictional data only. Do not add accounts, analytics, or network requests.
+
+Include a short test plan. Navigate by keyboard and compare every route with the actual space before use. Tell me which checks still need a person.
+
+CRAFT
+Clarify • Help new visitors find a library space.
+Resource • A fictional floor plan, zone labels, and plain-language directions.
+Assemble • Make a selectable floor map and text list. Selecting a zone reveals a short route.
+Fortify • Navigate by keyboard and compare every route with the actual space before use.
+Transfer • Walk a route with a colleague and correct confusing directions.
+
+https://mguhlin.github.io/craft/tools/library-floor-map/

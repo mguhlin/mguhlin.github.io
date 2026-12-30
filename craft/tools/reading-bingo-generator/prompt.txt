@@ -1,0 +1,18 @@
+Reading bingo
+
+I’m a school librarian. Give readers a range of ways to enjoy books.
+
+Use these materials or invent safe examples. A list of short reading challenges and a free center square.
+
+Build a printable five-by-five board with a free center, shuffled challenges, and a clear way to mark each square. Give me one offline HTML file with all styles and scripts included. Use navy, silver, and blue with legible type. Include visible keyboard focus and a phone layout. Use fictional data only. Do not add accounts, analytics, or network requests.
+
+Include a short test plan. Complete a row, a column, and both diagonals. Print one page. Tell me which checks still need a person.
+
+CRAFT
+Clarify • Give readers a range of ways to enjoy books.
+Resource • A list of short reading challenges and a free center square.
+Assemble • Build a printable five-by-five board with a free center, shuffled challenges, and a clear way to mark each square.
+Fortify • Complete a row, a column, and both diagonals. Print one page.
+Transfer • Invite a partner to swap out an inaccessible challenge.
+
+https://mguhlin.github.io/craft/tools/reading-bingo-generator/

@@ -1,0 +1,18 @@
+Collection snapshot
+
+I’m a school librarian. Help staff decide which collection area to examine.
+
+Use these materials or invent safe examples. An invented inventory with subject, publication year, and usage counts.
+
+Summarize sample holdings by category with a readable table and chart. Flag gaps for discussion. Give me one offline HTML file with all styles and scripts included. Use navy, silver, and blue with legible type. Include visible keyboard focus and a phone layout. Use fictional data only. Do not add accounts, analytics, or network requests.
+
+Include a short test plan. Recalculate one total by hand and check for missing values. Keep borrowing records out. Tell me which checks still need a person.
+
+CRAFT
+Clarify • Help staff decide which collection area to examine.
+Resource • An invented inventory with subject, publication year, and usage counts.
+Assemble • Summarize sample holdings by category with a readable table and chart. Flag gaps for discussion.
+Fortify • Recalculate one total by hand and check for missing values. Keep borrowing records out.
+Transfer • Ask staff what other evidence they need before making a purchase.
+
+https://mguhlin.github.io/craft/tools/collection-diversity-dashboard/

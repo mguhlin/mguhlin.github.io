@@ -1,0 +1,18 @@
+Library hours
+
+I’m a school librarian. Help families tell when the library opens.
+
+Use these materials or invent safe examples. A sample weekly schedule, closures, and borrowing rules.
+
+Show today’s hours, the weekly schedule and a message for closed days. Keep the schedule easy to edit. Give me one offline HTML file with all styles and scripts included. Use navy, silver, and blue with legible type. Include visible keyboard focus and a phone layout. Use fictional data only. Do not add accounts, analytics, or network requests.
+
+Include a short test plan. Check one minute before opening, at closing, and on a holiday. Label the time zone. Tell me which checks still need a person.
+
+CRAFT
+Clarify • Help families tell when the library opens.
+Resource • A sample weekly schedule, closures, and borrowing rules.
+Assemble • Show today’s hours, the weekly schedule and a message for closed days. Keep the schedule easy to edit.
+Fortify • Check one minute before opening, at closing, and on a holiday. Label the time zone.
+Transfer • Ask the front desk to check the next schedule change.
+
+https://mguhlin.github.io/craft/tools/library-hours-card/

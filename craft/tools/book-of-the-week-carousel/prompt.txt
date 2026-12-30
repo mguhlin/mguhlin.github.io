@@ -1,0 +1,18 @@
+Book of the week
+
+I’m a school librarian. Spotlight books that readers might overlook.
+
+Use these materials or invent safe examples. Five invented titles, short pitches, and optional local cover images.
+
+Show one staff pick at a time with previous, next, and pause controls. Use a text cover if no image is available. Give me one offline HTML file with all styles and scripts included. Use navy, silver, and blue with legible type. Include visible keyboard focus and a phone layout. Use fictional data only. Do not add accounts, analytics, or network requests.
+
+Include a short test plan. Try a long title, a missing cover, and the pause button. Tell me which checks still need a person.
+
+CRAFT
+Clarify • Spotlight books that readers might overlook.
+Resource • Five invented titles, short pitches, and optional local cover images.
+Assemble • Show one staff pick at a time with previous, next, and pause controls. Use a text cover if no image is available.
+Fortify • Try a long title, a missing cover, and the pause button.
+Transfer • Ask a colleague to nominate next week’s book and refresh the list.
+
+https://mguhlin.github.io/craft/tools/book-of-the-week-carousel/
